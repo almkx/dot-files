@@ -65,3 +65,4 @@ Font: JetBrains Mono
 - Symlink `Logseq.desktop` and set up app 
 - Copy `~/.config/monitors.xml` to `/var/lib/gdm/seat0/config/`
     - Set permissions with `sudo chown 60580:65534 monitors.xml`
+- Load `fidelity-advisor` as unpacked Chrome extension
